@@ -1,0 +1,70 @@
+# Comfort247
+
+> Comfort247 is a premium UK-based online furniture retailer offering high-quality sofas, chairs, and tables with flexible finance options and free delivery on orders over £999.
+
+## About Comfort247
+
+Comfort247 is a furniture e-commerce store specialising in luxury and contemporary home furnishings. The brand focuses on delivering comfort-driven designs at competitive prices, with a curated selection of sofas, armchairs, accent chairs, coffee tables, and desks. All products are available with flexible monthly payment plans and the store offers free delivery on orders exceeding £999. A Winter Sale with up to 50% off selected sofas is currently running.
+
+## Product Categories
+
+### Sofas
+Luxurious sofas for every living space, including corner sofas, 3-seaters, and U-shape configurations. Available in premium materials such as Italian leather, linen blends, and velvet. Brands and styles include the Milano Corner Sofa, Coastal 3-Seater, and Bishop U Shape Sofa.
+
+### Chairs
+Comfortable chairs for work and relaxation, ranging from Scandinavian-inspired armchairs to executive desk chairs and velvet accent chairs. Crafted with materials including solid oak, premium wool blends, and genuine leather.
+
+### Tables
+Elegant tables for dining and living spaces, including marble coffee tables and other designer pieces suited to modern interiors.
+
+## Current Product Catalogue
+
+- **Milano Corner Sofa** - Premium Italian leather corner sofa with adjustable headrests and built-in storage. Available in brown, charcoal, and tan.
+- **Nordic Armchair** - Scandinavian-inspired armchair with solid oak legs and premium wool blend fabric.
+- **Coastal 3-Seater** - Relaxed coastal-style sofa in natural linen with deep cushions.
+- **Executive Desk Chair** - Ergonomic office chair with genuine leather upholstery and adjustable lumbar support.
+- **Marble Coffee Table** - Contemporary coffee table with Italian Carrara marble top and brushed gold legs.
+- **Velvet Accent Chair** - Statement accent chair in luxurious velvet with brass-tipped legs.
+- **Bishop U Shape Sofa** - Large luxury U-shape sofa in beige with scatter-back cushions.
+
+## Website Pages
+
+- **Home** (`/`): Landing page showcasing featured products, current promotions, and product categories.
+- **Shop** (`/shop.php`): Full product catalogue with filtering by category.
+- **Product Detail** (`/product.php?id={id}`): Individual product pages with image gallery, zoom magnifier, colour options, pricing, and add-to-cart functionality.
+- **Category** (`/category.php`): Browse products by category (Sofas, Chairs, Tables).
+- **Cart** (`/cart.php`): Shopping cart with quantity management and order summary.
+- **Checkout** (`/checkout.php`): Secure checkout process for completing orders.
+- **About** (`/about.php`): Company information and brand story.
+- **Contact** (`/contact.php`): Contact form and delivery/returns information.
+- **FAQ** (`/faq.php`): Frequently asked questions covering products, delivery, returns, and services.
+
+## Key Features
+
+- **Product Image Magnifier**: Hover-to-zoom functionality on product images with a 2.5x magnification lens for inspecting product details.
+- **Flexible Finance**: Monthly payment options available on all products.
+- **Free Delivery**: Complimentary delivery on orders over £999.
+- **Colour Options**: Multiple colour variants available on select products.
+- **Responsive Design**: Fully mobile-optimised shopping experience.
+- **Secure Checkout**: Protected order processing with session-based cart management.
+
+## Business Information
+
+- **Currency**: GBP (£)
+- **Market**: United Kingdom
+- **Delivery**: Free on orders over £999
+- **Current Promotion**: Winter Sale - Up to 50% off selected sofas
+- **Finance**: Monthly payment plans available
+
+## Contact
+
+Customers can reach Comfort247 through the contact page at `/contact.php` for enquiries about products, delivery, returns and refunds, and finance options.
+
+## Technical Details
+
+- Built with PHP
+- JSON-based product catalogue
+- Session-based shopping cart
+- Server-side rendered pages
+- CSS with custom properties for consistent theming
+- Mobile-responsive layout
